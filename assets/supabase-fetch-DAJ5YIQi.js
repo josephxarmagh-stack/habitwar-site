@@ -1,0 +1,1 @@
+async function i(r){typeof r.order=="function"&&(r=r.order("id"));let e=0,o=[];for(;;){const{data:t,error:a}=await r.range(e,e+1e3-1);if(a)throw a;if(!Array.isArray(t))throw new Error("History response was incomplete");if(t.length===0||(o=o.concat(t),t.length<1e3))break;e+=1e3}return o}export{i as f};

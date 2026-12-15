@@ -12,6 +12,7 @@
   <meta property="og:image" content="https://gethabitwar.com/og-image.png" />
   <meta property="og:url" content="https://gethabitwar.com/best-simple-habit-tracker.html" />
   <meta name="apple-itunes-app" content="app-id=6758056745" />
+  <!-- 380 · Count taps per check-in and describe shared habits in search too. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -22,7 +23,7 @@
         "name": "What is the simplest habit tracker app?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For pure solo tracking, Streaks (iOS, paid) is the most polished minimal tracker. For a simple habit tracker that adds real accountability, Habit War is free on iOS and the web: one tap per habit per day, streaks, and optional head-to-head competitions with friends. Most habit apps fail because of complexity — pick one where the daily action is a single tap."
+          "text": "For pure solo tracking, Streaks (iOS, paid) is the most polished minimal tracker. For a simple habit tracker that adds real accountability, Habit War is free on iOS and the web: one tap per check-in, streaks, and optional head-to-head competitions with friends. Most habit apps fail because of complexity — pick one where the daily action is a single tap."
         }
       },
       {
@@ -38,7 +39,7 @@
         "name": "Is there a free habit tracker without a subscription?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Habit War is completely free on the iOS App Store with no ads and no subscription, and the full app also runs in any web browser at gethabitwar.com. Loop Habit Tracker is a free open-source option on Android."
+          "text": "Yes. Habit War is completely free on the iOS App Store with no ads and no subscription, and friends can play in the browser at gethabitwar.com. Loop Habit Tracker is a free open-source option on Android."
         }
       },
       {
@@ -46,7 +47,7 @@
         "name": "What is the best habit tracker to use with friends?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Habit War is built specifically for tracking habits with friends: a live feed of everyone's wins and misses, reactions and nudges, and 'wars' — head-to-head competitions over any habit with rankings and stakes. HabitShare is a simpler sharing-only alternative without the competitive layer."
+          "text": "Habit War lets friends see wins and misses for habits you share, react and send nudges. Compete over your whole day or a habit you tap once a day. HabitShare is a simpler sharing-only alternative without the competitive layer."
         }
       }
     ]
@@ -63,6 +64,19 @@
     th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a;vertical-align:top}
     th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
     td:first-child{color:#fafafa;font-weight:700;white-space:nowrap}
+    /* 380 · Stack each row on phones and repeat the column names so the last cell stays readable. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"Best for"}
+      td:nth-child(3)::before{content:"Price"}
+      td:nth-child(4)::before{content:"The catch"}
+    }
     .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
     .note{font-size:13px;color:#71717a}
     header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
@@ -94,7 +108,8 @@
 
     <h2>How to actually choose</h2>
     <p><strong style="color:#fafafa">If you're disciplined already</strong> and want a private checklist: Streaks (Apple) or Loop (Android). Both excellent, both solo.</p>
-    <p><strong style="color:#fafafa">If you keep quitting habit apps</strong>, the missing ingredient is social stakes, not prettier charts. Research on habit formation consistently finds accountability to real people outperforms self-tracking alone. That's the entire design of <a href="https://gethabitwar.com">Habit War</a>: the daily action is one tap, your friends see every win and every miss in a live feed, and when you want pressure, you start a war — a head-to-head competition over any habit, with a countdown, rankings, and stakes like "loser buys dinner."</p>
+    <!-- 380 · Only shared habits show up for friends. A one-habit war needs one tap a day. -->
+    <p><strong style="color:#fafafa">If you keep quitting habit apps</strong>, the missing ingredient is social stakes, not prettier charts. Research on habit formation consistently finds accountability to real people outperforms self-tracking alone. In <a href="https://gethabitwar.com">Habit War</a>, friends see wins and misses for habits you share in the Feed. Want more pressure? Start a war over your whole day or a habit you tap once a day.</p>
     <p><strong style="color:#fafafa">If competition stresses you out</strong>: HabitShare gives you friendly visibility without leaderboards.</p>
 
     <h2>What "simple" should mean in a habit tracker</h2>
@@ -108,7 +123,8 @@
     <h2 id="faq">Frequently asked questions</h2>
     <div class="faq">
       <h3>What is the simplest habit tracker app?</h3>
-      <p>For solo tracking, Streaks. For simple tracking with accountability, Habit War — one tap per habit per day, free, with friends and competitions layered on only if you want them.</p>
+      <!-- 380 · A habit can take several check-ins in one day. -->
+      <p>For solo tracking, Streaks. For simple tracking with accountability, try Habit War. One tap per check-in, free, with friends and competitions only if you want them.</p>
       <h3>Why do most habit trackers fail?</h3>
       <p>Complexity and zero social stakes. Logging starts to feel like work, and nobody notices when you stop. Pick a one-tap app, and tell at least one friend.</p>
       <h3>Is there a free habit tracker without a subscription?</h3>

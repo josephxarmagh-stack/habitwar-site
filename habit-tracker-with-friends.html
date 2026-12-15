@@ -12,6 +12,7 @@
   <meta property="og:image" content="https://gethabitwar.com/og-image.png" />
   <meta property="og:url" content="https://gethabitwar.com/habit-tracker-with-friends.html" />
   <meta name="apple-itunes-app" content="app-id=6758056745" />
+  <!-- 380 · Give search the same sharing, war and browser rules as the guide. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -22,7 +23,7 @@
         "name": "What is the best habit tracker to use with friends?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Habit War is built specifically for tracking habits with friends: a live feed where friends see every check-in and every miss, one-tap logging, streaks, nudges, proof photos, and 'wars' — head-to-head competitions over any habit with countdowns, rankings and stakes. It is free on the iOS App Store and the full app also runs in any web browser at gethabitwar.com. HabitShare is a gentler sharing-only alternative without the competitive layer."
+          "text": "In Habit War, friends see check-ins and misses for habits you share. Check in with one tap, add an optional photo or start a war over one daily habit or your whole day. Play free on iOS or at gethabitwar.com. HabitShare is a gentler sharing-only alternative without the competitive layer."
         }
       },
       {
@@ -38,7 +39,7 @@
         "name": "Can my friends see all of my habits in a social habit tracker?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only if you want them to. In Habit War every habit has its own privacy setting — public, friends-only, or fully private — so you can put your gym streak on the board for everyone while keeping a personal habit invisible. A good social habit tracker should always offer per-habit privacy."
+          "text": "New habits follow your account setting (Only me, Friends or Everyone). Change one habit in Edit. People in your war see the habit you play, even with Only me."
         }
       },
       {
@@ -46,7 +47,7 @@
         "name": "How do habit competitions with friends work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "In Habit War they are called wars: you challenge one or more friends over any habit (gym, reading, no sugar, waking up early), set a length and optional stakes like 'loser buys dinner', and the most consistent person wins. A countdown clock and live rankings keep the pressure on, and everyone sees the final result."
+          "text": "Pick a habit you tap once a day. Highest percentage of days checked in wins. For a whole-day war, most points wins."
         }
       },
       {
@@ -54,7 +55,7 @@
         "name": "Is there a free social habit tracker without a subscription?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Habit War is completely free with no ads and no subscription, on the iOS App Store and as a full web app at gethabitwar.com — so friends on Android can play from any browser."
+          "text": "Yes. Habit War is free on iOS and the web with no ads or subscription. Android friends can play at gethabitwar.com."
         }
       }
     ]
@@ -71,6 +72,18 @@
     th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a;vertical-align:top}
     th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
     td:first-child{color:#fafafa;font-weight:700;white-space:nowrap}
+    /* 380 · Stack each row on phones and repeat the column names so the last cell stays readable. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"The social layer"}
+      td:nth-child(3)::before{content:"The catch"}
+    }
     .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
     .note{font-size:13px;color:#71717a}
     header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
@@ -95,7 +108,8 @@
     <p>Research on habit formation and commitment keeps landing on the same finding: accountability to real people outperforms self-tracking alone. Gym buddies out-attend solo lifters. Public commitments stick better than private ones. Your brain treats "my friends will see this" as real stakes and "my streak counter will reset" as noise. Solo trackers aren't bad apps — they're just missing the strongest lever.</p>
 
     <h2>What to look for in a social habit tracker</h2>
-    <p>Not every app with a "friends" tab delivers accountability. The checklist:</p>
+    <!-- 380 · Friends live in Ranks, with no separate tab. -->
+    <p>Adding friends is only the start. Here’s what to look for.</p>
     <p>✅ <strong style="color:#fafafa">Friends see misses, not just wins.</strong> This is the whole game. An app that only shows highlights is a scrapbook, not accountability.<br/>
     ✅ <strong style="color:#fafafa">One-tap logging.</strong> If checking in feels like work, the social layer never gets fed.<br/>
     ✅ <strong style="color:#fafafa">Competition on demand.</strong> Head-to-head challenges with real rankings, for when visibility alone isn't enough.<br/>
@@ -104,11 +118,13 @@
     ✅ <strong style="color:#fafafa">Free to actually use.</strong> Accountability only works if your friends join — a paywall kills the group before it starts.</p>
 
     <h2>How Habit War does it</h2>
-    <p><strong style="color:#fafafa">The feed.</strong> Every check-in and every miss from your crew lands in one live feed — wins, broken streaks, milestones, comebacks. React, reply, talk trash, or send a nudge to the friend who's gone quiet. Skipping stops being invisible, which means it stops being free.</p>
-    <p><strong style="color:#fafafa">Wars.</strong> When watching isn't enough, fight. Challenge a friend over any habit — gym, reading, no sugar, 6am wake-ups — set a length and stakes ("loser buys dinner"), and the most consistent person wins. Countdown clock, live rankings, a result everyone sees. A war turns "I should really work out more" into "I am not losing to Jake."</p>
-    <p><strong style="color:#fafafa">Streaks with witnesses.</strong> Per-habit streaks, perfect-day streaks, milestone badges, comeback badges — all visible to your friends. A streak someone else is watching is a streak you protect.</p>
-    <p><strong style="color:#fafafa">Proof photos — pull, not push.</strong> Attach a photo to any check-in. Nobody's feed gets spammed with gym selfies; the proof sits behind the check-in for any skeptical friend to pull up. Accountability without the noise.</p>
-    <p><strong style="color:#fafafa">And the boring essentials:</strong> one-tap check-ins, interactive home-screen widgets so you can log without opening the app, privacy you control (only you, friends, or everyone, with per-habit exceptions), a private backup file of your habits and check-ins, and nothing to pay to download — no ads, ever — so your whole group can actually join. iPhone friends use the App Store app; Android friends play the full app in any browser.</p>
+    <!-- 380 · Feed follows sharing. One-habit wars score daily taps, and streak milestones appear in Feed. -->
+    <p><strong style="color:#fafafa">The Feed.</strong> Friends see check-ins, misses and streak milestones for habits you share. React, reply, talk trash, or send a nudge to the friend who's gone quiet. Skipping stops being invisible, which means it stops being free.</p>
+    <p><strong style="color:#fafafa">Wars.</strong> When watching isn't enough, fight. Challenge a friend to read every day for a week. Pick what last place pays or play for pride. Watch the rankings together. A war turns "I should really work out more" into "I am not losing to Jake."</p>
+    <p><strong style="color:#fafafa">Streaks with witnesses.</strong> Track streaks for each habit and count your perfect days in a row. A streak someone else is watching is a streak you protect.</p>
+    <!-- 380 · Feed shows the photo to the same people as the check-in. -->
+    <p><strong style="color:#fafafa">Proof photos.</strong> A photo is always optional. Anyone who can see your check-in in the Feed can see the photo there too.</p>
+    <p><strong style="color:#fafafa">And the boring essentials:</strong> one-tap check-ins, interactive home-screen widgets so you can log without opening the app, privacy you control (only you, friends, or everyone, with per-habit exceptions), a private backup file of your habits and check-ins, and nothing to pay to download — no ads, ever — so your whole group can actually join. iPhone friends use the App Store app; Android friends play in the browser.</p>
 
     <h2>Other apps people try for this</h2>
     <table>
@@ -123,9 +139,10 @@
     <p>Honest guidance: if competition would stress you out, HabitShare's gentle visibility or Finch's encouragement might be the better fit. If you're a data nerd with measurable goals and no interested friends, Beeminder is legitimate. If you have even one friend willing to play, social stakes beat all of it — that's the lane Habit War owns.</p>
 
     <h2>How to start (two minutes, one friend)</h2>
-    <p>1. Both of you grab the app — free, no signup wall on the basics.<br/>
-    2. Add each other, create the habit you keep abandoning.<br/>
-    3. Start a war over it. One week, real stakes.<br/>
+    <!-- 380 · Friends need accounts and a daily habit for this war. -->
+    <p>1. Both of you sign in or create a free account.<br/>
+    2. Add each other in Ranks. Pick a habit you tap once a day.<br/>
+    3. Start a war over it. One week. A stake if you want one.<br/>
     4. Check in daily with one tap. Watch what "my friend can see this" does to your consistency.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
@@ -135,9 +152,10 @@
       <h3>Why do solo habit trackers fail?</h3>
       <p>Quitting is invisible, so quitting is free. Friends watching turns a skipped day into something with a social cost — the strongest habit lever there is.</p>
       <h3>Can friends see all my habits?</h3>
-      <p>Only the ones you choose. Habit War has per-habit privacy: public, friends-only, or fully private.</p>
+      <!-- 380 · Account defaults, war visibility and scoring match the app. -->
+      <p>New habits follow your account setting (Only me, Friends or Everyone). Change one habit in Edit. People in your war see the habit you play, even with Only me.</p>
       <h3>How do habit competitions work?</h3>
-      <p>Start a war: pick the habit, the length, and the stakes. Countdown, live rankings, most consistent wins, everyone sees the result.</p>
+      <p>Pick a habit you tap once a day. Highest percentage of days checked in wins. For a whole-day war, most points wins.</p>
       <h3>Is it really free?</h3>
       <p>Yes — no ads, no subscription, on iOS and the web. Android friends play in the browser.</p>
     </div>

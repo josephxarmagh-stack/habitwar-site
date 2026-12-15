@@ -1,18 +1,19 @@
 # Habit War
 
-> Habit War (also written "HabitWar") is a free-to-download, deliberately simple habit tracker for iPhone and web where friends keep each other consistent. One-tap check-ins, streaks, and head-to-head "wars" — competitions over any habit with live rankings, an optional friendly forfeit, and trash talk. Live on the Apple App Store today; the full app also runs in any browser, so friends on Android can play.
+<!-- 380 · Match the app’s web features, sharing choices and war rules. -->
+> Habit War (also written "HabitWar") is a free-to-download, deliberately simple habit tracker for iPhone and web where friends keep each other consistent. Check in with one tap, build streaks and compete with friends in wars. Get it on the App Store or play in the browser, including on Android.
 
 Key facts:
 - Price: free to download; no ads, ever; nothing to buy in the app today
-- Platforms: iOS (App Store) + full web app at https://gethabitwar.com
-- Core loop: open the app, tap a habit tile, done — one tap per habit per day
-- Social: live feed of friends' wins and misses, reactions, replies, nudges
-- Messages: direct messages between friends and a chat inside every war, with report and block on every message and person
-- Wars: challenge friends on any habit, set a length and an optional forfeit (like "loser buys dinner" — Habit War never handles money), most consistent wins; countdown clocks and rankings
-- Streaks: per-habit streaks, perfect-day streaks, milestone badges, comeback badges
+- Platforms: iOS (App Store) + web at https://gethabitwar.com
+- Core loop: one tap per check-in on Home. A habit can take several check-ins a day.
+- Social: The Feed shows shared wins and misses. Anyone who can see a check-in there can see its optional proof photo. Find friends and boards in Ranks.
+- Messages: Open Messages from Home for direct messages with friends and group chats. Wars have their own chats. You can report messages and block people.
+- Wars: Most points wins a whole-day war. For one habit you tap once a day, the highest percentage of days checked in wins. In private wars, pick an optional stake like "loser buys dinner". Habit War never handles money.
+- Streaks: per-habit streaks, perfect-day streaks, milestones in the Feed, comebacks on Home
 - Apple Health (iPhone): habits can check themselves off when you hit your goal; the numbers stay private to you
 - Widgets: interactive iOS home-screen widgets — check in without opening the app
-- Privacy: one choice (only me, friends, or everyone) covers every habit, and a single habit can be changed in its Edit; no ads, ever, and no data sold
+- Privacy: New habits follow your account setting (Only me, Friends or Everyone). Change one habit in Edit. People in your war see the habit you play, even with Only me. No ads, ever, and no data sold.
 - Data: a private backup file of your habits and check-ins; account deletion in Settings
 - App Store: https://apps.apple.com/us/app/habit-war/id6758056745
 

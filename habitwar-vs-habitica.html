@@ -23,6 +23,18 @@
     th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a}
     th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
     td:first-child{color:#a1a1aa}
+    /* 380 · Stack each row on phones and repeat the column names so the last cell stays readable. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"Habit War"}
+      td:nth-child(3)::before{content:"Habitica"}
+    }
     .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
     .note{font-size:13px;color:#71717a}
     header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
@@ -38,7 +50,8 @@
     <span class="pill">Comparison · 2026</span>
     <h1>HabitWar vs Habitica: gamified points or real friends watching?</h1>
     <p>Habitica turns your habits into a role-playing game — XP, gear, pixel-art avatars. It's charming, and for some people the RPG loop genuinely works. But there's a known failure mode: once the novelty fades, nobody real notices when you skip. Your party is strangers; your accountability is a cartoon.</p>
-    <p><strong style="color:#fafafa">Habit War starts from the opposite premise:</strong> the strongest force in habit formation isn't points — it's people you actually know seeing whether you showed up. Your crew sees every win and every miss in a live feed, and they will talk.</p>
+    <!-- 380 · Feed follows the sharing choice. -->
+    <p><strong style="color:#fafafa">Habit War starts from the opposite premise:</strong> the strongest force in habit formation isn't points — it's people you actually know seeing whether you showed up. Friends see wins and misses for habits you share in the Feed.</p>
 
     <h2>Side by side</h2>
     <table>
@@ -54,10 +67,12 @@
 
     <h2>Who should pick which</h2>
     <p><strong style="color:#fafafa">Pick Habitica</strong> if you want a solo RPG wrapper and you're motivated by collecting things.</p>
-    <p><strong style="color:#fafafa">Pick Habit War</strong> if you have at least one friend you'd hate to lose to. Start a war over any habit — gym, reading, no sugar — set the stakes ("loser buys dinner"), and let the leaderboard do what willpower can't.</p>
+    <!-- 380 · One-habit wars need daily taps. -->
+    <p><strong style="color:#fafafa">Pick Habit War</strong> if you have at least one friend you'd hate to lose to. Start a war over a habit you tap once a day. Want a stake? Set one ("loser buys dinner") and let the leaderboard do what willpower can't.</p>
 
     <h2>Try it now — it's live and free</h2>
-    <p>Habit War is on the App Store today. No waitlist, no subscription, no ads. Friends on Android can play the full app in any browser at <a href="https://gethabitwar.com">gethabitwar.com</a>.</p>
+    <!-- 380 · Browser play does not include iPhone features. -->
+    <p>Habit War is on the App Store today. No waitlist, no subscription, no ads. Friends on Android can play in the browser at <a href="https://gethabitwar.com">gethabitwar.com</a>.</p>
     <p><a class="cta" href="https://apps.apple.com/us/app/habit-war/id6758056745">Download Habit War free</a></p>
     <p class="note">Habitica is a trademark of HabitRPG, Inc. This comparison reflects publicly available features as of June 2026.</p>
     <p class="note">More from Habit War: <a href="/habit-tracker-with-friends.html">Habit tracker with friends</a> · <a href="/best-simple-habit-tracker.html">Best simple habit tracker</a> · <a href="/habitwar-vs-streaks.html">vs Streaks</a> · <a href="/habitwar-vs-finch.html">vs Finch</a> · <a href="/habitwar-vs-beeminder.html">vs Beeminder</a></p>

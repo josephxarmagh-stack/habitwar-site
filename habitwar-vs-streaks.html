@@ -23,6 +23,18 @@
     th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a}
     th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
     td:first-child{color:#a1a1aa}
+    /* 380 · Stack each row on phones and repeat the column names so the last cell stays readable. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"Habit War"}
+      td:nth-child(3)::before{content:"Streaks"}
+    }
     .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
     .note{font-size:13px;color:#71717a}
     header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
@@ -38,17 +50,20 @@
     <span class="pill">Comparison · 2026</span>
     <h1>HabitWar vs Streaks: why solo trackers quietly fail</h1>
     <p>Streaks is one of the best-crafted solo habit trackers on iOS — clean rings, Apple-polished, an Apple Design Award on the shelf. If a private checklist were enough, it would have fixed your habits already.</p>
-    <p>The catch is in the research: self-tracking alone rarely survives week three. Nobody sees you quit, so quitting is free. <strong style="color:#fafafa">Habit War makes quitting expensive</strong> — your crew sees every check-in and every miss in a live feed, your streaks are public to your friends, and wars put a leaderboard (and bragging rights) on the line.</p>
+    <!-- 380 · Friends see check-ins for shared habits. -->
+    <p>The catch is in the research: self-tracking alone rarely survives week three. Nobody sees you quit, so quitting is free. <strong style="color:#fafafa">Habit War makes quitting expensive.</strong> Friends see check-ins, misses and streaks for habits you share. Wars put bragging rights on the line.</p>
 
     <h2>Side by side</h2>
     <table>
       <tr><th></th><th style="color:#34d399">Habit War</th><th>Streaks</th></tr>
       <tr><td>Core loop</td><td>Social — friends watch your board</td><td>Solo checklist</td></tr>
       <tr><td>Competition</td><td>Wars: rankings, countdowns, stakes, trash talk</td><td>None</td></tr>
-      <tr><td>Feed</td><td>Live wins, misses, milestones &amp; comebacks</td><td>None</td></tr>
-      <tr><td>Streak drama</td><td>Milestones, broken-streak alerts, comeback badges</td><td>Personal stats</td></tr>
+      <!-- 380 · Feed shows milestones. Comebacks are on Home and streak-loss alerts are off. -->
+      <tr><td>Feed</td><td>Shared wins, misses and streak milestones</td><td>None</td></tr>
+      <tr><td>Streak drama</td><td>Perfect days and comebacks on Home</td><td>Personal stats</td></tr>
       <tr><td>Widgets</td><td>Interactive — check in from the home screen</td><td>Yes</td></tr>
-      <tr><td>Platforms</td><td>iOS + full web app (Android friends can play)</td><td>Apple only</td></tr>
+      <!-- 380 · Apple Health and widgets need iOS. -->
+      <tr><td>Platforms</td><td>iOS + web (Android friends can play)</td><td>Apple only</td></tr>
       <tr><td>Price</td><td>Free, no ads</td><td>Paid up front</td></tr>
     </table>
 
