@@ -1,1 +1,0 @@
-import{cX as n}from"./index-tUMv_t2l.js";class s extends n{async open(){return new Promise((r,e)=>{e(new Error("Not implemented for web."))})}async openAndroid(){return new Promise((r,e)=>{e(new Error("Not implemented for web."))})}async openIOS(){return new Promise((r,e)=>{e(new Error("Not implemented for web."))})}}export{s as NativeSettingsWeb};
