@@ -1,7 +1,7 @@
 {
   "name": "Habit War",
   "short_name": "Habit War",
-  "description": "Build unbreakable habits. Track streaks, compete with friends, and dominate your day.",
+  "description": "Level up your life. Go to war with your friends.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -9,7 +9,7 @@ Key facts:
 - Core loop: one tap per check-in on Home. A habit can take several check-ins a day.
 - Social: The Feed shows shared wins and misses. Anyone who can see a check-in there can see its optional proof photo. Find friends and boards in Ranks.
 - Messages: Open Messages from Home for direct messages with friends and group chats. Wars have their own chats. You can report messages and block people.
-- Wars: Most points wins a whole-day war. For one habit you tap once a day, the highest percentage of days checked in wins. In private wars, pick an optional stake like "loser buys dinner". Habit War never handles money.
+- Wars: Most points wins a whole-day war. For one habit you tap once a day, the highest percentage of days checked in wins. Habit War never handles money.
 - Streaks: per-habit streaks, perfect-day streaks, milestones in the Feed, comebacks on Home
 - Apple Health (iPhone): habits can check themselves off when you hit your goal; the numbers stay private to you
 - Widgets: interactive iOS home-screen widgets — check in without opening the app
