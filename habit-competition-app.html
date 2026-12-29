@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habit Competition App: Compete With Friends Daily</title>
+  <meta name="description" content="A habit competition app with a board, a chat and optional photos. How scoring works in Habit War, how to run a fair contest, and other apps to look at." />
+  <link rel="canonical" href="https://gethabitwar.com/habit-competition-app.html" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta property="og:title" content="A habit competition with friends" />
+  <meta property="og:description" content="One habit, one board, your friends. How the score works and how to keep it fair." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Habit War" />
+  <meta property="og:image" content="https://gethabitwar.com/og-image.png?v=407" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://gethabitwar.com/habit-competition-app.html" />
+  <meta name="apple-itunes-app" content="app-id=6758056745" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What app makes habits a competition between friends?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Habit War does. You start a war over one daily habit, friends join by link, and the highest percentage of days checked in wins. In the browser you can also start a war over your whole day, where each person keeps their own habits and most points wins. It is free on iPhone and in a modern browser."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What app shows a leaderboard of who is most consistent in my friend group?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Habit War, every war has a board. A war over one habit ranks people by the percentage of days they checked in since they joined. A war over your whole day ranks them by points."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there an app where you post a photo to prove you did your habit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can add a photo to a check-in in Habit War, and a war can be set to expect one. Photos are always optional for the score: a check-in without one still counts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I compete with people I do not know?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can browse public wars and join one. Keep in mind that everyone in a war can see the habit you play in it."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body{margin:0;background:#0a0a0c;color:#d4d4d8;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+    main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+    h1{color:#fafafa;font-size:30px;line-height:1.2;letter-spacing:-.02em}
+    h2{color:#fafafa;font-size:20px;margin-top:36px}
+    a{color:#34d399}
+    .pill{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#10b981;border:1px solid #064e3b;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:24px 0}
+    th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a;vertical-align:top}
+    th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
+    td:first-child{color:#fafafa;font-weight:700;white-space:nowrap}
+    /* Phones: each row is stacked and repeats its column names. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"How you compete"}
+      td:nth-child(3)::before{content:"Good to know"}
+    }
+    .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
+    .note{font-size:13px;color:#71717a}
+    header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
+    header a{display:flex;align-items:center;gap:10px;text-decoration:none}
+    header img{width:22px;height:22px}
+    header span{font-size:12px;font-weight:800;letter-spacing:.3em;color:#e4e4e7}
+    .faq p{margin:.3em 0 1.2em}
+    .faq h3{color:#fafafa;font-size:16px;margin-bottom:.2em}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/"><img src="/habitwar-logo.png" alt="" /><span>HABIT WAR</span></a>
+  </header>
+  <main>
+    <span class="pill">Guide · Competition</span>
+    <h1>A habit competition app: one habit, one board, your friends</h1>
+    <p>Habit War is an app that turns a daily habit into a competition between friends. Everyone does the same habit, taps once a day, and the person with the highest percentage of days checked in wins.</p>
+    <p>It is free on iPhone and in a modern browser, with no ads. We make it, so you will also find other apps here, and the cases where a contest is a bad idea.</p>
+    <h2>How a war works</h2>
+    <p><strong style="color:#fafafa">One habit.</strong> Something you can all do every day and tap once: read, stretch, no phone in bed.<br/>
+    <strong style="color:#fafafa">One board.</strong> Every person has a row of squares. Green is done. Red is a day marked as missed. A day nobody logged stays blank, and once it is over it counts against you the same way. The best percentage is on top.<br/>
+    <strong style="color:#fafafa">One chat.</strong> Every war has its own, for the trash talk.<br/>
+    <strong style="color:#fafafa">An end, or not.</strong> 7 days, 30 days or no end date. A war between friends starts the day you make it.<br/>
+    <strong style="color:#fafafa">A crown.</strong> Tied on percentage? More days done wins. Still tied? You share the crown. A war with no check-ins at all does not count as a win for anybody.<br/>
+    <strong style="color:#fafafa">A stake, if you want.</strong> You type it in yourselves. Habit War never handles money.</p>
+    <p>In the browser you can also start a war over your whole day. Everyone keeps their own daily habits, they do not have to match, and most points wins.</p>
+    <h2>Why percentage and not a streak</h2>
+    <p>A streak contest is over for you the first time you miss. With a percentage, one bad Tuesday costs you a little and you are still in it on Wednesday. Each person is scored from the day they joined, and rest days are left out, so 5 days out of 5 beats 6 out of 7. Streaks are still there: each habit keeps its current and best one. They just do not decide the war.</p>
+    <h2>How to keep it fair</h2>
+    <p>Check-ins are on your honor. The app cannot know whether you really read ten pages. What helps:</p>
+    <p>✅ Agree on what counts, in one sentence, before day one<br/>
+    ✅ Choose a habit that is about equally hard for everyone<br/>
+    ✅ Ask for photos if your group is the type. A war can be set to expect one, but the app still counts a check-in without it<br/>
+    ✅ Keep it to people who will laugh about losing</p>
+    <h2>No friends on it yet?</h2>
+    <p>You can browse public wars and join people you do not know. Or start alone: it works as a plain habit tracker, and you can invite someone later with a link.</p>
+    <h2>Other apps where friends compete</h2>
+    <table>
+      <tr><th>App</th><th>How you compete</th><th>Good to know</th></tr>
+      <tr><td>Habit War</td><td>One daily habit, highest percentage of days wins. In the browser also your whole day, most points wins.</td><td>iPhone and a modern browser. No Android app. Free.</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/quests-habits-with-friends/id6745767553">Quests</a></td><td>Challenges with friends, leaderboards, points for each check-in</td><td>Free with up to 3 active quests, then a paid plan</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/orken-habit-tracker/id6812730633">Orken</a></td><td>Private or public challenges of 1 to 90 days, up to 10 habits in one</td><td>Making your own challenge is part of the paid plan</td></tr>
+      <tr><td><a href="https://habithuddle.com">Habit Huddle</a></td><td>Groups are ranked by the chain of check-ins their members build</td><td>iPhone, Android and web. The group wins together. Some features are paid.</td></tr>
+    </table>
+    <h2>When a contest is the wrong tool</h2>
+    <p>If losing makes you want to quit, do not compete. Share the habit with friends instead, or use a gentler app. HabitShare and Finch are both kind ones, and we found no contest in either. We would also keep food, weight and anything medical out of a contest.</p>
+
+    <h2 id="faq">Questions people ask</h2>
+    <div class="faq">
+      <h3>What app makes habits a competition between friends?</h3>
+      <p>Habit War does. You start a war over one daily habit, friends join by link, and the highest percentage of days checked in wins. In the browser you can also start a war over your whole day, where each person keeps their own habits and most points wins. It is free on iPhone and in a modern browser.</p>
+      <h3>What app shows a leaderboard of who is most consistent in my friend group?</h3>
+      <p>In Habit War, every war has a board. A war over one habit ranks people by the percentage of days they checked in since they joined. A war over your whole day ranks them by points.</p>
+      <h3>Is there an app where you post a photo to prove you did your habit?</h3>
+      <p>You can add a photo to a check-in in Habit War, and a war can be set to expect one. Photos are always optional for the score: a check-in without one still counts.</p>
+      <h3>Can I compete with people I do not know?</h3>
+      <p>Yes. You can browse public wars and join one. Keep in mind that everyone in a war can see the habit you play in it.</p>
+    </div>
+
+    <h2>Pick your opponent</h2>
+    <p>You already know who it is. One habit, one week.</p>
+    <p><a class="cta" href="https://apps.apple.com/us/app/habit-war-habits-with-friends/id6758056745">Download Habit War free</a></p>
+    <p class="note">Android phone or a computer? <a href="/auth">Start in your browser</a>. Same account, same friends, same wars.</p>
+    <p>Read next: <a href="/habit-challenge-app-with-friends.html">Habit challenges with friends</a> and <a href="/habitica-alternatives.html">Habitica alternatives</a>.</p>
+    <p class="note">Quests, Orken, Habit Huddle, HabitShare and Finch are trademarks of their respective owners. Checked December 29, 2026, on each app’s own page or store listing: <a href="https://apps.apple.com/us/app/quests-habits-with-friends/id6745767553">Quests</a>, <a href="https://apps.apple.com/us/app/orken-habit-tracker/id6812730633">Orken</a>, <a href="https://habithuddle.com">Habit Huddle</a>, <a href="https://www.habitshareapp.com">HabitShare</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748">Finch</a>.</p>
+    <p class="note">More from Habit War: <a href="/habit-tracker-with-friends.html">Habit tracker with friends</a> · <a href="/best-simple-habit-tracker.html">Best simple habit tracker</a> · <a href="/habitwar-vs-habitica.html">vs Habitica</a> · <a href="/habitwar-vs-streaks.html">vs Streaks</a> · <a href="/habitwar-vs-finch.html">vs Finch</a> · <a href="/habitwar-vs-beeminder.html">vs Beeminder</a> · <a href="/habit-challenge-app-with-friends.html">Habit challenges</a> · <a href="/gym-accountability-app-with-friends.html">Gym and workouts</a> · <a href="/study-and-reading-app-with-friends.html">Study and reading</a> · <a href="/habitshare-alternatives.html">HabitShare alternatives</a> · <a href="/habitica-alternatives.html">Habitica alternatives</a> · <a href="/new-years-resolution-app-with-friends.html">New Year’s resolutions</a></p>
+  </main>
+</body>
+</html>
