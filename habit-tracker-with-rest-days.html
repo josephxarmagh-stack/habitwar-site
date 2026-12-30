@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habit Tracker With Rest Days and 3 Times a Week Habits</title>
+  <meta name="description" content="How to track a habit you do three times a week, what a rest day does to your streak in Habit War, and what happens when you miss a day." />
+  <link rel="canonical" href="https://gethabitwar.com/habit-tracker-with-rest-days.html" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta property="og:title" content="Rest days and three times a week, without losing your streak" />
+  <meta property="og:description" content="Three ways to plan days off, and what each one does to your streak." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Habit War" />
+  <meta property="og:image" content="https://gethabitwar.com/og-image.png?v=407" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://gethabitwar.com/habit-tracker-with-rest-days.html" />
+  <meta name="apple-itunes-app" content="app-id=6758056745" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How can I track habits I only do three times a week?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Habit War, set the habit to a number of times a week and choose 3. It looks at the last seven days, and the streak counts weeks, so it does not matter which days you pick."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a habit tracker that does not reset my streak on rest days?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. In Habit War, days you did not plan do not break a streak, and a day you mark as a rest day is passed over. Mark it on the day itself, because a rest day saved late can count as missed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I repair a missed day?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you did the habit and forgot to tap, you can fill in the past day. If you missed it, the streak starts again and your best streak stays. Version 13.0 of the iPhone app can offer, once a month, to turn a missed day into a rest day. There is no streak freeze to buy or collect."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do rest days count against me in a war?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. In a war over one habit, days marked as rest are left out of the percentage."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body{margin:0;background:#0a0a0c;color:#d4d4d8;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+    main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+    h1{color:#fafafa;font-size:30px;line-height:1.2;letter-spacing:-.02em}
+    h2{color:#fafafa;font-size:20px;margin-top:36px}
+    a{color:#34d399}
+    .pill{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#10b981;border:1px solid #064e3b;border-radius:999px;padding:4px 12px;margin-bottom:18px}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:24px 0}
+    th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #27272a;vertical-align:top}
+    th{color:#71717a;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
+    td:first-child{color:#fafafa;font-weight:700;white-space:nowrap}
+    /* Phones: each row is stacked and repeats its column names. */
+    @media (max-width:600px){
+      table,tbody,tr,td{display:block}
+      tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tr+tr{margin:14px 0;border:1px solid #27272a;border-radius:12px}
+      td,td:first-child{white-space:normal;overflow-wrap:anywhere;padding:10px 14px}
+      td:first-child{font-size:16px;font-weight:700;color:#fafafa}
+      td:last-child{border:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#34d399}
+      td:nth-child(2)::before{content:"How to set it"}
+      td:nth-child(3)::before{content:"What the streak does"}
+    }
+    .cta{display:inline-block;background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:14px 28px;text-decoration:none;margin-top:12px}
+    .note{font-size:13px;color:#71717a}
+    header{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid #18181b}
+    header a{display:flex;align-items:center;gap:10px;text-decoration:none}
+    header img{width:22px;height:22px}
+    header span{font-size:12px;font-weight:800;letter-spacing:.3em;color:#e4e4e7}
+    .faq p{margin:.3em 0 1.2em}
+    .faq h3{color:#fafafa;font-size:16px;margin-bottom:.2em}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/"><img src="/habitwar-logo.png" alt="" /><span>HABIT WAR</span></a>
+  </header>
+  <main>
+    <span class="pill">Guide · Rest days</span>
+    <h1>A habit tracker with rest days, for habits you do not do every day</h1>
+    <p>In Habit War you can set a habit to three times a week, or to set days such as Monday, Wednesday and Friday. The days off do not break your streak. For a habit you do every day, you can mark a single day as a rest day.</p>
+    <p>It is free on iPhone and in a modern browser. We make it, and lower down we name apps that protect a streak in ways ours does not.</p>
+    <h2>Three ways to have a day off</h2>
+    <table>
+      <tr><th>Your habit</th><th>How to set it</th><th>What the streak does</th></tr>
+      <tr><td>Gym, any three days</td><td>A number of times a week: 3</td><td>Counts weeks. It looks at the last seven days, so it does not matter which three.</td></tr>
+      <tr><td>Piano on Monday and Thursday</td><td>Specific days</td><td>Counts those days only. The other days are not asked for.</td></tr>
+      <tr><td>Every day, but today you are ill</td><td>Every day, and mark today as a rest day</td><td>Passes over it. A rest day does not add to the streak and does not end it.</td></tr>
+    </table>
+    <h2>How to mark a rest day</h2>
+    <p>Hold the day’s square and choose Rest day. In a browser you can also right-click it. <strong style="color:#fafafa">Do it on the day itself.</strong> A rest day that is saved late can count as missed, so that nobody can turn last week’s misses into rest.</p>
+    <h2>What happens when you miss a day</h2>
+    <p>The streak for that habit starts again. There is no streak freeze to buy or collect. Your best streak stays. Your percentage goes down a little: one missed day in thirty still leaves you at about 97%.</p>
+    <p>If you did it and only forgot to tap, open the calendar and fill in that day. It counts. The exception is a war where everybody agreed on same day check-ins, and every public war works that way.</p>
+    <p>Version 13.0 of the iPhone app can offer, once a month, to turn a missed day into a rest day. The browser does not offer it.</p>
+    <h2>Rest days in a war with friends</h2>
+    <p>A war over one habit needs a habit that is set to every day. Mark your day off as a rest day and it is left out of your score: 5 days out of 5 beats 6 out of 7. Agree with your friends how many rest days are fair before you start.</p>
+    <h2>How to choose</h2>
+    <p>✅ You care about the total, not the day: a number of times a week<br/>
+    ✅ You have a fixed class or a fixed evening: specific days<br/>
+    ✅ It is small enough to do daily: every day, with a rest day when you really need one</p>
+    <h2>When another app is better</h2>
+    <p><strong style="color:#fafafa">You go away often.</strong> <a href="https://apps.apple.com/us/app/do-habits-get-it-done/id1103961876">Do Habits</a> has Skip Days and a Vacation Mode for the streak. Free for up to 3 habits.<br/>
+    <strong style="color:#fafafa">You want odd rhythms.</strong> <a href="https://apps.apple.com/us/app/streaks/id963034692">Streaks</a> can repeat a habit every few days, or a number of times per fortnight, month or year. $5.99 on the US App Store.<br/>
+    <strong style="color:#fafafa">You only count steps.</strong> <a href="https://apps.apple.com/us/app/stepup-pedometer-step-counter/id979101825">StepUp</a> has Rest Days for its step streaks, and is free.</p>
+
+    <h2 id="faq">Questions people ask</h2>
+    <div class="faq">
+      <h3>How can I track habits I only do three times a week?</h3>
+      <p>In Habit War, set the habit to a number of times a week and choose 3. It looks at the last seven days, and the streak counts weeks, so it does not matter which days you pick.</p>
+      <h3>Is there a habit tracker that does not reset my streak on rest days?</h3>
+      <p>Yes. In Habit War, days you did not plan do not break a streak, and a day you mark as a rest day is passed over. Mark it on the day itself, because a rest day saved late can count as missed.</p>
+      <h3>Can I repair a missed day?</h3>
+      <p>If you did the habit and forgot to tap, you can fill in the past day. If you missed it, the streak starts again and your best streak stays. Version 13.0 of the iPhone app can offer, once a month, to turn a missed day into a rest day. There is no streak freeze to buy or collect.</p>
+      <h3>Do rest days count against me in a war?</h3>
+      <p>No. In a war over one habit, days marked as rest are left out of the percentage.</p>
+    </div>
+
+    <h2>Set it up the way you really live</h2>
+    <p>If you train three days a week, do not promise seven. Set it to three.</p>
+    <p><a class="cta" href="https://apps.apple.com/us/app/habit-war-habits-with-friends/id6758056745">Download Habit War free</a></p>
+    <p class="note">Android phone or a computer? <a href="/auth">Start in your browser</a>. Same account, same friends, same wars.</p>
+    <p>Read next: <a href="/gym-accountability-app-with-friends.html">Gym accountability with friends</a> and <a href="/free-habit-tracker-offline-backup.html">What is free, and what works offline</a>.</p>
+    <p class="note">Do Habits, Streaks and StepUp are trademarks of their respective owners. Checked December 29, 2026, on each app’s own page or store listing: <a href="https://apps.apple.com/us/app/do-habits-get-it-done/id1103961876">Do Habits</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692">Streaks</a>, <a href="https://apps.apple.com/us/app/stepup-pedometer-step-counter/id979101825">StepUp</a>.</p>
+    <p class="note">More from Habit War: <a href="/habit-tracker-with-friends.html">Habit tracker with friends</a> · <a href="/best-simple-habit-tracker.html">Best simple habit tracker</a> · <a href="/habitwar-vs-habitica.html">vs Habitica</a> · <a href="/habitwar-vs-streaks.html">vs Streaks</a> · <a href="/habitwar-vs-finch.html">vs Finch</a> · <a href="/habitwar-vs-beeminder.html">vs Beeminder</a> · <a href="/habit-challenge-app-with-friends.html">Habit challenges</a> · <a href="/gym-accountability-app-with-friends.html">Gym and workouts</a> · <a href="/habit-competition-app.html">Habit competitions</a> · <a href="/study-and-reading-app-with-friends.html">Study and reading</a> · <a href="/habitshare-alternatives.html">HabitShare alternatives</a> · <a href="/habitica-alternatives.html">Habitica alternatives</a> · <a href="/new-years-resolution-app-with-friends.html">New Year’s resolutions</a> · <a href="/free-habit-tracker-offline-backup.html">Free, offline, backup</a> · <a href="/habit-challenge-at-work.html">At work</a> · <a href="/walking-challenge-with-friends.html">Walking and steps</a> · <a href="/water-tracker-with-friends.html">Drinking water</a> · <a href="/wake-up-early-with-friends.html">Waking up early</a></p>
+  </main>
+</body>
+</html>
